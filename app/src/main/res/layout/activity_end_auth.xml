@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="24dp">
+    
+    
+    
+    
+    <com.airbnb.lottie.LottieAnimationView
+        android:layout_width="250dp"
+        android:layout_height="250dp"
+        app:lottie_rawRes="@raw/medicine"
+        app:lottie_autoPlay="true"
+        app:lottie_loop="true"/>
+
+
+    <TextView
+        android:id="@+id/welcomeText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Hello! Users"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="5dp"
+        android:layout_marginTop="10dp"/>
+
+    <TextView
+        android:id="@+id/welcomeInfoText"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="I am User-Authenticatior App"
+        android:textSize="20sp"
+        android:textStyle="bold"
+        android:layout_marginBottom="15dp" />
+
+
+    <TextView
+        android:id="@+id/welcomeDescText"
+        android:layout_width="300dp"
+        android:layout_height="wrap_content"
+        android:text="Log in securely and let's get you started. Authenticate once, access everything"
+        android:textSize="15sp"
+
+        android:textColor="#878686"
+        android:layout_marginBottom="20dp"
+        android:gravity="center"/>
+
+<!--    "Log your health data and let's get you feeling better. Track everything to take control 💊"-->
+
+    <Button
+        android:id="@+id/letsStartBtn"
+        android:layout_width="200dp"
+        android:layout_height="70dp"
+        android:text="Let's Start"
+        android:textStyle="bold"
+        android:textSize="20sp"
+        android:backgroundTint="#172CC8"
+        android:layout_marginBottom="10dp"
+        android:layout_marginTop="30dp"/>
+
+
+
+<!--    log Out button     but invisible    -->
+    <Button
+        android:id="@+id/logoutBtn"
+        android:layout_width="200dp"
+        android:layout_height="50dp"
+        android:text="Logout"
+        android:layout_marginLeft="350dp"
+
+        android:textStyle="bold"
+        android:backgroundTint="#172CC8"
+        android:visibility="invisible"/>
+
+</LinearLayout>
